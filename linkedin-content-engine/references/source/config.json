@@ -1,0 +1,86 @@
+{
+  "keys": {
+    "firecrawl": "~/.firecrawl_key",
+    "apify": "~/.apify_key",
+    "buffer": "~/.buffer_key",
+    "magicfit": "~/.magicfit_key"
+  },
+  "apify_actors": {
+    "linkedin_post_search": "harvestapi~linkedin-post-search",
+    "linkedin_post_detail": "apimaestro~linkedin-post-detail",
+    "x_search": "delicious_zebu~ultimate-x-twitter-advanced-search-scraper",
+    "reddit_titles": "trudax~reddit-scraper-lite",
+    "reddit_detail": "harshmaur~reddit-scraper"
+  },
+  "search_queries": [
+    "claude skill ads",
+    "claude skill meta ads",
+    "claude code marketing workflow",
+    "built a claude skill UGC",
+    "AI ad creative workflow comment",
+    "claude agents media buying",
+    "higgsfield ads workflow",
+    "AI UGC video ads system",
+    "comment and I'll send the playbook ads"
+  ],
+  "viral_thresholds": {
+    "min_comments": 150,
+    "comment_gate_signals": ["comment", "I'll send", "DM you", "drop a", "connect"]
+  },
+  "watchlist_seed": [
+    "nicolas-keller-856b35180",
+    "mike-futia-108709126",
+    "bharathnayakuni",
+    "ignacioprma",
+    "estefaniafreites",
+    "eugenio-zabell",
+    "dusan-radovanovic-365799245",
+    "manzar-khokhar",
+    "adriaan-dekker-google-ads-freelancer-rotterdam",
+    "barunbuilds",
+    "michel-lieben",
+    "jayant-joshi-ca",
+    "hannah-weng-ny",
+    "ivanfalco",
+    "yuzzy",
+    "lucie-sanchez-865b68392",
+    "noahfrydberg"
+  ],
+  "secondary_sources": {
+    "reddit_subs": ["PPC", "FacebookAds", "ecommerce", "shopify", "ClaudeAI", "marketing"],
+    "github_topics": ["claude-skills", "ad-creative", "marketing-automation"],
+    "x_search": ["claude skill ads", "AI UGC ads workflow"]
+  },
+  "idea_scoring": {
+    "saveability_bookmarkability": 0.45,
+    "engagement_pattern_match": 0.35,
+    "asset_giftability": 0.20
+  },
+  "categories": {
+    "A_curated_resources": "recently published skill files, AI-lab ebooks/guides, viral GitHub repos (<=14 days or spiking)",
+    "B_claude_ads_workflows": "Claude workflows producing ads/UGC/statics/product shoots; MagicFit render slot; 2-3x per week",
+    "C_marketing_hacks": "runnable marketing hacks from Reddit/X/LinkedIn/Instagram, repurposed with opinion + runnable version",
+    "D_skills_bundle_giveaways": "curated bundle of 8-12 real, recent, linkable skills solving one workflow for one ICP; see RULES.md for build methods and banner standard"
+  },
+  "hard_rules": [
+    "no competitor tool names in any post (Higgsfield, Arcads, Creatify, etc.)",
+    "no em dashes anywhere",
+    "trending-only: resource <=14 days old or spiking now",
+    "reference-first: every idea cites scraped sources",
+    "lead magnets built multi-step (research > framework > expand > compile)",
+    "media: two native 2500x2000 options per post, one load-bearing proof variant and one premium generated visual with exact HTML typography"
+  ],
+  "output": {
+    "ideas_per_day": "4, one per category (A/B/C/D), Farooq picks",
+    "hooks_per_idea": 3,
+    "drafts_dir": "drafts/",
+    "assets_dir": "assets/",
+    "media_dir": "media/"
+  },
+  "notion": {
+    "connected": true,
+    "parent_page_id": "394ffc5cf29f819f814ecc455af90bb7",
+    "database_id": "399ffc5cf29f81378bb2df8e4cbf0a9f",
+    "database_name": "Content Engine | Hermes"
+  }
+}

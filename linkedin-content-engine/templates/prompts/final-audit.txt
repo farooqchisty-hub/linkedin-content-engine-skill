@@ -1,0 +1,1 @@
+Run the deterministic final audit, finalize seen.json only after every verification passes, and deliver the verified public review links.

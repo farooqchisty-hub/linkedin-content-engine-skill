@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "required": ["run_date", "timezone", "categories"],
+  "properties": {
+    "run_date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "timezone": {"const": "Asia/Kolkata"},
+    "categories": {
+      "type": "object",
+      "required": ["A", "B", "C", "D"],
+      "properties": {
+        "A": {"$ref": "#/$defs/idea"},
+        "B": {"$ref": "#/$defs/idea"},
+        "C": {"$ref": "#/$defs/idea"},
+        "D": {"$ref": "#/$defs/idea"}
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "idea": {
+      "type": "object",
+      "required": ["category", "title", "trigger", "lane", "hook", "source_urls", "score_breakdown", "lead_magnet_brief", "proof_screenshot_source", "generated_visual_concept"],
+      "properties": {
+        "source_urls": {"type": "array", "minItems": 5, "maxItems": 10, "items": {"type": "string", "format": "uri"}}
+      }
+    }
+  }
+}
