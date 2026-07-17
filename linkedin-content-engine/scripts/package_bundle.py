@@ -40,6 +40,8 @@ def public_files(skill: Path) -> list[Path]:
     for path in sorted(skill.rglob("*")):
         if not path.is_file():
             continue
+        if "__pycache__" in path.parts or path.suffix.lower() == ".pyc" or path.name == ".DS_Store":
+            continue
         lower = path.name.lower()
         if lower in PRIVATE_NAMES or path.suffix.lower() in PRIVATE_SUFFIXES:
             raise RuntimeError("private-looking file in public skill: " + str(path.relative_to(skill)))
@@ -72,6 +74,8 @@ def write_private_zip(destination: Path, root: Path) -> None:
     with zipfile.ZipFile(destination, "w", zipfile.ZIP_DEFLATED) as archive:
         for path in sorted(root.rglob("*")):
             if not path.is_file():
+                continue
+            if "__pycache__" in path.parts or path.suffix.lower() == ".pyc" or path.name == ".DS_Store":
                 continue
             if any(parent == path or parent in path.parents for parent in excluded):
                 continue
